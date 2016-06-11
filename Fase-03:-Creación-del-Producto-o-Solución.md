@@ -1,0 +1,1 @@
+Crear el Producto o Solución, teniendo en cuenta la propuesta elegida en la Fase de Desarrollo de Ideas.
