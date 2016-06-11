@@ -1,0 +1,1 @@
+Indagar todo lo referente a a la técnica Stop Motion.
